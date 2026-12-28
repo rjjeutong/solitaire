@@ -4,7 +4,7 @@ The classic one-player patience (Klondike). One file, `index.html`: HTML, CSS an
 no build step, no dependencies. First version 2026-12-28 (Robert asked for "the solitaire"
 after the card games).
 
-- Live (once pushed): https://pocketgamehouse.com/solitaire/ (GitHub Pages, repo `rjjeutong/solitaire`, branch `main`).
+- Live: https://pocketgamehouse.com/solitaire/ (GitHub Pages, repo `rjjeutong/solitaire`, branch `main`).
 - Same family look as Fap Fap and Pick 2 (Titan One + Outfit), night-blue table, gold and coral.
 
 ## How it works
